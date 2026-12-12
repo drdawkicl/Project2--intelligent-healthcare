@@ -1,0 +1,7 @@
+model,ROC_AUC,average_precision,precision,recall,F1,balanced_accuracy
+Baseline,0.5,0.1128,0,0,0,0.5
+SVM,0.6343,0.1894,0.1644,0.5312,0.2511,0.594
+Logistic regression,0.6366,0.1973,0.1718,0.5056,0.2565,0.5979
+Gradient boosting,0.6373,0.1983,0.1809,0.4404,0.2564,0.5935
+MLP,0.6412,0.201,0.1913,0.3769,0.2538,0.5872
+Transformer,0.6424,0.2028,0.1913,0.3792,0.2543,0.5877
